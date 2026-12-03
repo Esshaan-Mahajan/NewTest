@@ -1,0 +1,20 @@
+{
+    "account_type": "savings",
+    "owner": "Esshaan",
+    "balance": 3570.0,
+    "transactions": [
+        {
+            "amount": 400.0,
+            "tx_type": "credit",
+            "note": "money added",
+            "timestamp": "2026-12-01T13:31:51"
+        },
+        {
+            "amount": 170.0,
+            "tx_type": "credit",
+            "note": "interest applied",
+            "timestamp": "2026-12-01T13:32:11"
+        }
+    ],
+    "interest_rate": 0.05
+}
